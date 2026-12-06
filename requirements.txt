@@ -1,0 +1,17 @@
+openai
+python-dotenv
+sounddevice
+numpy
+scipy
+colorama
+websockets
+# TTS & Audio
+edge-tts
+piper-tts
+pygame
+# Streaming
+chzzkpy
+# Discord
+discord.py
+PyNaCl
+# pyttsx3 # 제거 또는 주석 처리
